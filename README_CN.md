@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/branding/logo.png" alt="ScolioVision logo" width="230">
+</p>
+
 # ScolioVision · 曲度智衡
 
 ## 脊柱侧弯影像分析与康复交互科研系统

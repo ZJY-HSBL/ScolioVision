@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/branding/logo.png" alt="ScolioVision logo" width="230">
+</p>
+
 # ScolioVision · 曲度智衡
 
 Research prototype for manual Cobb-angle measurement and scoliosis imaging experiments. / 脊柱影像人工 Cobb 角测量及算法研究原型。

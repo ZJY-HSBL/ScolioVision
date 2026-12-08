@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/branding/logo.png" alt="ScolioVision logo" width="230">
+</p>
+
 # ScolioVision
 
 ## Scoliosis Imaging Analysis and Rehabilitation Interaction Research System
