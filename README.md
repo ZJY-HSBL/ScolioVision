@@ -1,7 +1,6 @@
 # ScolioVision · 曲度智衡
 
-> **Research-oriented scoliosis imaging analysis and rehabilitation interaction system**  
-> **面向脊柱侧弯影像分析与康复交互的科研型软件系统**
+Research prototype for manual Cobb-angle measurement and scoliosis imaging experiments. / 脊柱影像人工 Cobb 角测量及算法研究原型。
 
 [English](#english) · [中文](#中文) · [Architecture](docs/ARCHITECTURE.md) · [Research Protocol](docs/RESEARCH_PROTOCOL.md) · [API Contract](docs/API_CONTRACT.md)
 
@@ -12,10 +11,6 @@
 **Current default: user-selected four-point Cobb-angle geometry (no automatic detection).** Select the superior and inferior endplate endpoints in the image viewer. Undo, zoom, local JSON/PNG exports, and metadata-only local history are supported. Synthetic demo values are isolated behind an explicitly labelled mode; they are **not medical measurements**. The interface is a research prototype, not a medical device.
 
 **当前默认：人工四点终板标注 + 几何 Cobb 角计算；支持端点拖动微调与已导出 JSON 的恢复。** 可撤回标注、缩放影像、导出 JSON/PNG，并仅保存不含影像的历史元数据。模拟推理必须手动选择，不能用于临床。每次版本升级合并至 main 后，GitHub Actions 自动构建并创建附带静态网页 ZIP 的 Release。
-
-**v0.5.0 workstation redesign:** The app now opens in the measurement viewer. A consistent radiology-inspired shell, dark image viewport, four-stage workflow rail, file/resolution status, accessible controls, and shortcut zoom (+ / − / 0) keep attention on image annotation. Appearance is not evidence of medical validation.
-
-**v0.5.0 医学影像工作台视觉重构：** 默认进入影像测量；新增四阶段流程状态、暗色影像查看器、原图尺寸信息、快捷键缩放、统一的控制台与移动端布局。保持人工四点计算逻辑与研究用途边界，不借界面外观暗示临床认证。
 
 [Download Releases / 下载构建包](https://github.com/ZJY-HSBL/ScolioVision/releases)
 
@@ -132,9 +127,7 @@ ScolioVision provides a software platform for scoliosis-imaging research, algori
 
 ### 项目简介
 
-**ScolioVision（曲度智衡）** 是一套面向脊柱侧弯影像分析与康复交互的科研型软件系统。项目围绕影像输入、本地图像预处理、推理服务、结构化结果展示、分析历史管理和康复内容交互构建完整的软件工作流，为脊柱侧弯自动评估及相关计算机视觉研究提供统一的软件基础。
-
-系统采用模块化架构，将图像处理、推理服务、结果数据结构、前端交互和康复内容相互解耦，可灵活接入关键点检测、终板检测、图像分割、角度估计及其他深度学习模型。
+当前版本通过人工标注上下端椎终板的四个端点计算 Cobb 角，支持本地结果导出。外部检测模型可通过推理接口接入；本项目未经过临床验证。
 
 ### 核心功能
 
