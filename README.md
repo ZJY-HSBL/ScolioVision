@@ -4,11 +4,9 @@
 
 # ScolioVision · 曲度智衡
 
-Research prototype for manual Cobb-angle measurement and scoliosis imaging experiments. / 脊柱影像人工 Cobb 角测量及算法研究原型。
+A browser-based research prototype for measuring the Cobb angle from manually marked endplate points. / 脊柱影像人工终板标注与 Cobb 角测量研究原型。
 
 [English](#english) · [中文](#中文) · [Architecture](docs/ARCHITECTURE.md) · [Research Protocol](docs/RESEARCH_PROTOCOL.md) · [API Contract](docs/API_CONTRACT.md)
-
----
 
 ## Release v0.5.0 / 版本说明
 
