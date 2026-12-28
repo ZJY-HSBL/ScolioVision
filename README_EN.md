@@ -4,29 +4,27 @@
 
 # ScolioVision
 
-## Scoliosis Imaging Analysis and Rehabilitation Interaction Research System
+Research prototype for manual Cobb-angle measurement on spinal radiographs. Mark four endplate endpoints in the image viewer to measure the acute angle between the two lines. The viewer supports editing landmarks, history and export.
 
-ScolioVision is a research-oriented software system for scoliosis imaging workflows. It integrates image input, local preprocessing, inference services, structured result visualization, analysis-history management, and rehabilitation-content interaction into a unified framework.
-
-The modular design enables flexible integration of landmark detection, endplate detection, segmentation, angle-estimation, and other deep-learning models.
+Automatic end-vertebra selection, curve classification and clinical diagnosis are not provided. Model-service integration is available through an adapter.
 
 ## Core Capabilities
 
 - Radiograph upload and local preprocessing.
 - File-format and upload-size validation.
 - Unified inference-service adapter.
-- Structured Cobb-angle and curve-type presentation.
+- Manual Cobb-angle geometry and structured results.
 - Result-source, fingerprint, and result-band management.
 - Local analysis-history storage.
 - Rehabilitation exercise library with video interaction.
 - Responsive desktop/mobile interface.
-- Integration with Python, PyTorch, ONNX, Flask, FastAPI, and related services.
+- Adapter for external Python, PyTorch, ONNX, Flask or FastAPI model services.
 - Research protocol and API-contract documentation.
 
 ## Workflow
 
 ```text
-Image Input → Local Validation & Preprocessing → Inference Service → Structured Result → Visualization / History / Rehabilitation Interaction
+Radiograph → Local validation → Four manual landmarks → Cobb-angle geometry → Results / History
 ```
 
 ## Run
